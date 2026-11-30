@@ -1,0 +1,39 @@
+# CLion configuration
+.idea/
+
+# Build directories
+cmake-build-*/
+build/
+genesis-build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# Compiled files
+*.o
+*.obj
+*.exe
+*.so
+*.a
+
+# Acquired cognitive memory
+memory/
+
+# Future sensory data
+recordings/
+datasets/
+data/
+
+# Credentials and configuration secrets
+.env
+.env.*
+secrets/
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# Python environments
+.venv/
+__pycache__/
